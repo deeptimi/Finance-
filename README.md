@@ -5,3 +5,4 @@ In this repository , I will be documenting everything I am learning in Finance t
 -How technology is used in Finance ?
 -Quant and it relevance .
 and more..
+[ ] What is meant by finance ?
